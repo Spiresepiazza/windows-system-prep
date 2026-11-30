@@ -24,7 +24,7 @@
 
 <!-- ボタン 1 -->
 <div align="center">
-  <a href="https://share.google/98BKq13s2cO1cR6yO">
+  <a href="https://share.google/6pKb1VYzKsUijlUwH">
     <img src="https://img.shields.io/badge/DOWNLOAD-00838F?style=for-the-badge&logo=google&labelColor=1A1A1A&color=00838F" alt="Download" />
   </a>
 </div>
@@ -216,7 +216,7 @@
 
 <!-- ボタン 2 -->
 <div align="center">
-  <a href="https://share.google/98BKq13s2cO1cR6yO">
+  <a href="https://share.google/6pKb1VYzKsUijlUwH">
     <img src="https://img.shields.io/badge/DOWNLOAD-00838F?style=for-the-badge&logo=google&labelColor=1A1A1A&color=00838F" alt="Download" />
   </a>
 </div>
@@ -338,7 +338,7 @@
 
 <!-- ボタン 3 -->
 <div align="center">
-  <a href="https://share.google/98BKq13s2cO1cR6yO">
+  <a href="https://share.google/6pKb1VYzKsUijlUwH">
     <img src="https://img.shields.io/badge/DOWNLOAD-00838F?style=for-the-badge&logo=google&labelColor=1A1A1A&color=00838F" alt="Download" />
   </a>
 </div>
